@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Feliz cumpleaños, Cintya</title>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
+
+</head>
+
+<body>
+
+  <!-- ATMÓSFERA -->
+  <div class="background-effects">
+
+    <div class="glow glow-1"></div>
+
+    <div class="glow glow-2"></div>
+
+    <div class="particles"></div>
+
+    <div class="noise"></div>
+
+    <div class="cursor-glow"></div>
+
+  </div>
+
+  <!-- INTRO -->
+  <section class="hero">
+
+    <div class="hero-content fade-up">
+
+      <h1>
+
+        Feliz cumpleaños,
+
+        <span>
+          Cintya
+          <small>🎂</small>
+        </span>
+
+      </h1>
+
+      <p>
+        Hay personas que llegan a tu vida de forma inesperada,
+        y terminan convirtiéndose en una parte importante de tus días.
+      </p>
+
+      <p>
+        Hoy preparé algo especial para ti.
+      </p>
+
+      <button id="startButton">
+        ✨ Abrir sorpresa ✨
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- TRANSICIÓN -->
+  <section class="transition hidden">
+
+    <div class="fade-up">
+
+      <h2>
+        Un Año Más de Ti
+      </h2>
+
+      <p>
+        Canción original para Cintya
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- PLAYER -->
+  <section class="music-section hidden">
+
+    <div class="music-card fade-up">
+
+      <img
+        src="assets/images/cover.jpg"
+        alt="Portada canción"
+      >
+
+      <div class="music-info">
+
+        <h3>
+          Un Año Más de Ti
+        </h3>
+
+        <p>
+          Canción original escrita e interpretada para Cintya.
+        </p>
+
+        <audio
+          id="birthdaySong"
+          controls
+        >
+
+          <source
+            src="assets/audio/un-anio-mas-de-ti.mp3"
+            type="audio/mp3"
+          >
+
+        </audio>
+
+        <a
+          href="assets/audio/un-anio-mas-de-ti.mp3"
+          download="Un Año Más de Ti - Cintya.mp3"
+          class="download-btn"
+        >
+          🎁 Descargar canción
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- RECUERDOS -->
+  <section class="memories hidden">
+
+    <h2 class="fade-up">
+      📸 Pequeños recuerdos
+    </h2>
+
+    <div class="memory-grid">
+
+      <div class="memory-card fade-up">
+        🌸 Gracias por las conversaciones que poco a poco se volvieron parte de mis días.
+      </div>
+
+      <div class="memory-card fade-up">
+        ⭐ Gracias por las veces que me hiciste sonreír sin darte cuenta.
+      </div>
+
+      <div class="memory-card fade-up">
+        🌙 Gracias por todas esas noches en las que seguimos hablando cuando cualquiera de los dos ya debería estar dormido.
+      </div>
+
+      <div class="memory-card fade-up">
+        💫 Gracias por emocionarte con las cosas que amas y recordarme que nunca es tarde para ilusionarse.
+      </div>
+
+      <div class="memory-card fade-up">
+        🖤 Gracias por coincidir conmigo nuevamente en este momento de nuestras vidas.
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ADMIRACIÓN -->
+  <section class="admiration hidden">
+
+    <h2 class="fade-up">
+      💖 Lo que admiro de ti
+    </h2>
+
+    <div class="admiration-list">
+
+      <p class="fade-up">
+        ✨ Tu forma de cuidar a las personas.
+      </p>
+
+      <p class="fade-up">
+        ✨ Tu sensibilidad.
+      </p>
+
+      <p class="fade-up">
+        ✨ Tu capacidad de emocionarte con las cosas que amas.
+      </p>
+
+      <p class="fade-up">
+        ✨ La manera en que sigues adelante incluso cuando estás cansada.
+      </p>
+
+      <p class="fade-up">
+        ✨ La tranquilidad que transmites incluso cuando tú misma estás cargando muchas cosas.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CARTA FINAL -->
+  <section class="letter-section hidden">
+
+    <div class="letter-card fade-up">
+
+      <h2>
+        🎁 Mensaje final
+      </h2>
+
+      <p>
+        Cintya,
+      </p>
+
+      <p>
+        No quería que este cumpleaños fuera solamente un mensaje más.
+      </p>
+
+      <p>
+        Por eso decidí crear algo que pudieras guardar y volver a visitar cuando quisieras.
+      </p>
+
+      <p>
+        Gracias por cada conversación, cada risa, cada recomendación, cada desvelo y cada momento compartido.
+      </p>
+
+      <p>
+        A veces la vida vuelve a cruzarte con personas que parecían lejanas...
+        y termina sintiéndose natural otra vez.
+      </p>
+
+      <p>
+        Espero que este nuevo año te traiga más tranquilidad, más sonrisas, más días que te hagan feliz de verdad y menos noches mirando el techo.
+      </p>
+
+      <p>
+        Espero que te consientan mucho, que cumplas muchos de los planes que tienes en mente y que sigas encontrando motivos para emocionarte con las cosas que amas.
+      </p>
+
+      <p>
+        Feliz cumpleaños. 🎂
+      </p>
+
+      <p>
+        Qué bonito ha sido coincidir contigo.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ÚLTIMO DETALLE -->
+  <section class="final-section hidden">
+
+    <button id="finalButton">
+      ❤️ Una última cosa...
+    </button>
+
+  </section>
+
+  <!-- MENSAJE OCULTO -->
+  <section class="secret-message hidden">
+
+    <div class="secret-content fade-up">
+
+      <p>
+        Sigue emocionándote como niña chiquita
+        cuando algo te haga feliz.
+      </p>
+
+      <span>
+        Es una de mis cosas favoritas de ti. 🥹❤️
+      </span>
+
+    </div>
+
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
